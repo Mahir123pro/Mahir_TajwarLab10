@@ -1,0 +1,5 @@
+commit 038e71bd89728fb240eae3705004696648a8aa87
+Author: Mahir Tajwar <mahirtajwar@mac.mynetworksettings.com>
+Date:   Sun Nov 2 11:25:19 2025 -0500
+
+    Attempted to compile JUnit tests,setup errors
